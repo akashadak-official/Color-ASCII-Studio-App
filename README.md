@@ -1,3 +1,5 @@
+<img width="1918" height="1013" alt="Screenshot 2026-12-12 185924" src="https://github.com/user-attachments/assets/6392e588-8e4e-480f-8315-836be95a9810" />
+<img width="1918" height="1022" alt="Screenshot 2026-12-12 185843" src="https://github.com/user-attachments/assets/c57dd51a-8aca-42d6-b015-d61bbafffd28" />
 # Color ASCII Studio (Desktop App)
 
 A standalone dark-themed desktop application built with **CustomTkinter**, **tkinterdnd2**, and **Pillow**. Drop any image straight from your file manager onto the window to generate full-color ASCII art, preview it live, and export via your OS's native **Save As** dialog.
